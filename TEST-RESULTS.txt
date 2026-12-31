@@ -1,0 +1,1 @@
+PASS: 122 unique factory presets; 4 sample rates; mono/stereo + Linked/LR/MS; unity at 0%; bypass; response math; double precision; L/R and M/S isolation; automation; bounded Smart EQ; silence rejection.

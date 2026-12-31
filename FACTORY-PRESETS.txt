@@ -1,0 +1,168 @@
+
+Kick 1
+  - Fat Kick
+  - Punchy Kick
+  - Deep Kick
+  - Tight Kick
+  - Clicky Kick
+  - Blast Beat Kick
+  - Thunder Kick
+
+Kick 2
+  - Fat Kick
+  - Punchy Kick
+  - Deep Kick
+  - Tight Kick
+  - Clicky Kick
+  - Blast Beat Kick
+  - Thunder Kick
+
+Snare
+  - Fat Snare
+  - Punchy Snare
+  - Big Snare
+  - Bright Snare
+  - Cracking Snare
+  - Deep Snare
+  - Tight Snare
+  - Raw Black Metal Snare
+
+Tom 1
+  - Natural Tom 1
+  - Fat Tom 1
+  - Punchy Tom 1
+  - Deep Tom 1
+  - Tight Tom 1
+  - Resonant Tom 1
+  - Aggressive Tom 1
+
+Tom 2
+  - Natural Tom 2
+  - Fat Tom 2
+  - Punchy Tom 2
+  - Deep Tom 2
+  - Tight Tom 2
+  - Resonant Tom 2
+  - Aggressive Tom 2
+
+Tom 3
+  - Natural Tom 3
+  - Fat Tom 3
+  - Punchy Tom 3
+  - Deep Tom 3
+  - Tight Tom 3
+  - Resonant Tom 3
+  - Aggressive Tom 3
+
+Tom 4
+  - Natural Tom 4
+  - Fat Tom 4
+  - Punchy Tom 4
+  - Deep Tom 4
+  - Tight Tom 4
+  - Resonant Tom 4
+  - Aggressive Tom 4
+
+Tom 5
+  - Natural Tom 5
+  - Fat Tom 5
+  - Punchy Tom 5
+  - Deep Tom 5
+  - Tight Tom 5
+  - Resonant Tom 5
+  - Aggressive Tom 5
+
+Toms Bus
+  - Black Metal Toms
+  - Toms De-Mud
+  - Toms Attack
+
+Hi-Hat
+  - Clear
+  - Smooth
+  - Dark
+  - Metallic Definition
+
+Crash Cymbals
+  - Clear
+  - Smooth
+  - Dark
+  - Metallic Definition
+
+Ride
+  - Clear
+  - Smooth
+  - Dark
+  - Metallic Definition
+
+Overheads
+  - Natural Overheads
+  - Spacious Overheads
+  - Smooth Overheads
+
+Room
+  - Dark Atmosphere
+  - Large Room
+  - Tight Room
+
+Drum Bus
+  - Powerful Drums
+  - Punchy Drums
+  - Raw Black Metal Drums
+  - Natural Drums
+  - Warm Drums
+
+Rhythm Guitar
+  - Raw Black Metal
+  - Fat Guitar
+  - Aggressive Guitar
+  - Tight Guitar
+  - Cold Guitar
+  - Swedish Metal
+  - High Gain Clarity
+
+Lead Guitar
+  - Singing Lead
+  - Dark Lead
+  - Cutting Lead
+  - Smooth Lead
+
+Clean Guitar
+  - Warm Clean
+  - Bright Clean
+  - Atmospheric Clean
+
+Bass
+  - Fat Bass
+  - Punchy Bass
+  - Growling Bass
+  - Deep Bass
+  - Tight Bass
+  - Distorted Bass
+
+Extreme Vocals
+  - Raw Screams
+  - Aggressive Screams
+  - Fat Growls
+  - Deep Growls
+  - Cutting Screams
+
+Clean Vocals
+  - Warm Vocal
+  - Bright Vocal
+  - Fat Vocal
+  - Clear Vocal
+  - Smooth Vocal
+
+Atmospheric Vocals
+  - Ritual Whispers
+  - Dark Voice
+  - Ghostly Voice
+
+Master Bus
+  - Raw Black Metal Master
+  - Dark Master
+  - Warm Analogue Master
+  - Punchy Metal Master
+  - Balanced Master
+  - Heavy Master
