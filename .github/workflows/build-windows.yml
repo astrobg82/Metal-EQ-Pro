@@ -1,0 +1,57 @@
+name: Build ATRANIUM METAL EQ PRO - Windows x64
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'Source/**'
+      - 'Tests/**'
+      - 'CMakeLists.txt'
+      - '.github/workflows/build-windows.yml'
+      - 'INSTALL-VST3.bat'
+
+permissions:
+  contents: read
+
+jobs:
+  build-windows:
+    runs-on: windows-2022
+    timeout-minutes: 50
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Configure with Visual Studio 2022 x64
+        run: cmake -S . -B build -G "Visual Studio 17 2022" -A x64
+      - name: Build independent DSP tests
+        run: cmake --build build --config Release --target CoreTests
+      - name: Run DSP regression tests
+        run: ctest --test-dir build -C Release --output-on-failure
+      - name: Compile the VST3
+        run: cmake --build build --config Release --target AtraniumMetalEQ_VST3 --parallel 2
+      - name: Package Windows VST3
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $bundle = 'build/AtraniumMetalEQ_artefacts/Release/VST3/Atranium Metal EQ Pro.vst3'
+          if (!(Test-Path -LiteralPath "$bundle/Contents/x86_64-win/Atranium Metal EQ Pro.vst3")) {
+            throw 'Expected x64 VST3 bundle was not produced.'
+          }
+          New-Item -ItemType Directory -Force -Path 'package/dist' | Out-Null
+          Copy-Item -LiteralPath $bundle -Destination 'package/dist' -Recurse
+          Copy-Item -LiteralPath 'INSTALL-VST3.bat','FACTORY-PRESETS.txt' -Destination 'package'
+          @'
+          ATRANIUM METAL EQ PRO - Windows x64 development build
+
+          Close your DAW. Extract this entire archive, then right-click INSTALL-VST3.bat and select Run as administrator.
+          Alternatively copy the entire Atranium Metal EQ Pro.vst3 folder from dist to C:\Program Files\Common Files\VST3.
+          Open Fender Studio Pro and rescan if necessary.
+          This is an unsigned development build. The independent DSP tests ran during this build.
+          The graphical interface and DAW compatibility still need local testing.
+          '@ | Set-Content -Encoding utf8 'package/INSTALL.txt'
+      - name: Upload installable plugin package
+        uses: actions/upload-artifact@v4
+        with:
+          name: Atranium_Metal_EQ_Pro_Windows_x64
+          path: package/
+          if-no-files-found: error
+          retention-days: 14
